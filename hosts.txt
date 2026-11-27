@@ -1,0 +1,4 @@
+# Um host ou IP por linha. Linhas com # são comentários.
+8.8.8.8        # DNS do Google
+1.1.1.1        # DNS da Cloudflare
+github.com
